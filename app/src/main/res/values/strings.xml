@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Nine Traits</string>
+    <style name="Theme.NineTraits" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#13191B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:colorAccent">#F9AA83</item>
+    </style>
+</resources>

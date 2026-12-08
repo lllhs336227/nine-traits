@@ -1,0 +1,775 @@
+{
+  "variants": [
+    {
+      "name": "Waiting for collaboration",
+      "state": {
+        "col": [],
+        "noCol": false,
+        "stars": {},
+        "owned": [],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "ordering": [],
+      "cards": []
+    },
+    {
+      "name": "Skipped collaboration",
+      "state": {
+        "col": [],
+        "noCol": true,
+        "stars": {},
+        "owned": [],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "ordering": [
+        "bard",
+        "ez",
+        "ezmf",
+        "ezxy",
+        "ion",
+        "ionyn",
+        "kat",
+        "cla"
+      ],
+      "cards": [
+        {
+          "kind": "best",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Ekko",
+            "Vi",
+            "Malzahar"
+          ],
+          "active": [
+            "HS",
+            "JZ",
+            "RB",
+            "EDM",
+            "ARC",
+            "BG",
+            "FR",
+            "JUG",
+            "PRO",
+            "SW"
+          ],
+          "near": [],
+          "score": 10
+        },
+        {
+          "kind": "cheap",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Neeko",
+            "Olaf",
+            "Varus"
+          ],
+          "active": [
+            "HS",
+            "RK",
+            "JZ",
+            "RB",
+            "ARC",
+            "BG",
+            "ENC",
+            "FR",
+            "SW"
+          ],
+          "near": [
+            "EDM",
+            "JUG",
+            "PRO"
+          ],
+          "score": 9
+        },
+        {
+          "kind": "alt",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Viego",
+            "Briar",
+            "Syndra"
+          ],
+          "active": [
+            "HS",
+            "JZ",
+            "RB",
+            "ARC",
+            "BG",
+            "CHO",
+            "FR",
+            "SLY",
+            "SW"
+          ],
+          "near": [
+            "EDM"
+          ],
+          "score": 9
+        }
+      ]
+    },
+    {
+      "name": "First collaboration",
+      "state": {
+        "col": [
+          "Taric",
+          "Camille",
+          "Ezreal",
+          "Senna",
+          "Tibbers",
+          "Mundo"
+        ],
+        "noCol": false,
+        "stars": {},
+        "owned": [],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "ordering": [
+        "ez",
+        "ezmf",
+        "ezxy",
+        "cla",
+        "bard",
+        "ion",
+        "ionyn",
+        "kat"
+      ],
+      "cards": [
+        {
+          "kind": "best",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Lucian",
+            "Ezreal",
+            "Senna",
+            "Leona",
+            "KSante",
+            "Mundo"
+          ],
+          "active": [
+            "HS",
+            "JZ",
+            "RB",
+            "ARC",
+            "BG",
+            "COL",
+            "ENC",
+            "FR",
+            "HIT",
+            "MGR"
+          ],
+          "near": [],
+          "score": 10
+        },
+        {
+          "kind": "cheap",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Lucian",
+            "Ezreal",
+            "Senna",
+            "Olaf",
+            "Taric",
+            "Varus"
+          ],
+          "active": [
+            "HS",
+            "RK",
+            "JZ",
+            "RB",
+            "ARC",
+            "COL",
+            "ENC",
+            "FR",
+            "HIT",
+            "JUG"
+          ],
+          "near": [],
+          "score": 10
+        },
+        {
+          "kind": "alt",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Lucian",
+            "Ezreal",
+            "Senna",
+            "Ekko",
+            "Braum",
+            "Mundo"
+          ],
+          "active": [
+            "HS",
+            "JZ",
+            "RB",
+            "ARC",
+            "COL",
+            "ENC",
+            "FR",
+            "HIT",
+            "JUG"
+          ],
+          "near": [
+            "TD",
+            "IB",
+            "MGR",
+            "PRO"
+          ],
+          "score": 9
+        }
+      ]
+    },
+    {
+      "name": "Incomplete collaboration",
+      "state": {
+        "col": [
+          "Taric",
+          "Camille"
+        ],
+        "noCol": false,
+        "stars": {},
+        "owned": [],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "ordering": [],
+      "cards": []
+    },
+    {
+      "name": "Extra population, emblem, and unlock",
+      "state": {
+        "col": [
+          "Gnar",
+          "Camille",
+          "Nasus",
+          "Shyvana",
+          "Yuumi"
+        ],
+        "noCol": false,
+        "stars": {},
+        "owned": [],
+        "lockedOwned": [],
+        "extra": 1,
+        "emblems": [
+          {
+            "trait": "JZ"
+          },
+          {
+            "trait": "KDA"
+          }
+        ],
+        "unlocked": [
+          "Vlad"
+        ]
+      },
+      "ordering": [
+        "bard",
+        "ez",
+        "ezmf",
+        "ezxy",
+        "ion",
+        "ionyn",
+        "cla",
+        "kat"
+      ],
+      "cards": [
+        {
+          "kind": "best",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Gnar",
+            "Shyvana",
+            "Yuumi",
+            "Draven"
+          ],
+          "active": [
+            "HS",
+            "IB",
+            "JZ",
+            "RB",
+            "ARC",
+            "BG",
+            "COL",
+            "FR",
+            "SW",
+            "TS"
+          ],
+          "near": [
+            "EDM",
+            "ENC"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "cheap",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Gnar",
+            "Camille",
+            "Nasus",
+            "Katarina"
+          ],
+          "active": [
+            "HS",
+            "CLA",
+            "JZ",
+            "RB",
+            "ARC",
+            "BG",
+            "COL",
+            "FR",
+            "SLY",
+            "SW"
+          ],
+          "near": [
+            "RK",
+            "EDM",
+            "TS"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "alt",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Nasus",
+            "Shyvana",
+            "Yuumi",
+            "Jhin"
+          ],
+          "active": [
+            "HS",
+            "CLA",
+            "JZ",
+            "RB",
+            "ARC",
+            "BG",
+            "COL",
+            "ENC",
+            "FR",
+            "SW"
+          ],
+          "near": [
+            "IB",
+            "EDM"
+          ],
+          "score": 10
+        }
+      ]
+    }
+  ],
+  "owned": [
+    {
+      "name": "Unselected",
+      "state": {
+        "col": [],
+        "noCol": false,
+        "stars": {},
+        "owned": [],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "active": [],
+      "near": [],
+      "score": 0,
+      "cards": [],
+      "swaps": [],
+      "timedOut": false
+    },
+    {
+      "name": "Owned K/DA and repeated emblem",
+      "state": {
+        "col": [],
+        "noCol": false,
+        "stars": {
+          "Ahri": 3
+        },
+        "owned": [
+          "Ahri",
+          "Mel",
+          "Swain",
+          "Galio",
+          "Bard",
+          "Jax"
+        ],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [
+          {
+            "trait": "JZ"
+          },
+          {
+            "trait": "JZ"
+          }
+        ],
+        "unlocked": []
+      },
+      "active": [
+        "KDA",
+        "JZ",
+        "RB",
+        "ARC",
+        "FR",
+        "SW"
+      ],
+      "near": [
+        "EDM",
+        "BG",
+        "CHO"
+      ],
+      "score": 6,
+      "cards": [
+        {
+          "kind": "best",
+          "heroes": [
+            "Ahri",
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "Viego",
+            "Briar",
+            "KSante"
+          ],
+          "score": 10
+        },
+        {
+          "kind": "cheap",
+          "heroes": [
+            "Ahri",
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "Katarina",
+            "Kayn",
+            "Kennen"
+          ],
+          "score": 9
+        },
+        {
+          "kind": "alt",
+          "heroes": [
+            "Ahri",
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "Ekko",
+            "KSante",
+            "Vi"
+          ],
+          "score": 10
+        }
+      ],
+      "swaps": [],
+      "timedOut": false
+    },
+    {
+      "name": "Minimum swaps with a lock",
+      "state": {
+        "col": [
+          "Taric",
+          "Camille",
+          "Ezreal",
+          "Senna",
+          "Tibbers",
+          "Mundo"
+        ],
+        "noCol": false,
+        "stars": {},
+        "owned": [
+          "Mel",
+          "Swain",
+          "Galio",
+          "Bard",
+          "Jax",
+          "KSante",
+          "Ashe",
+          "Garen",
+          "Leona"
+        ],
+        "lockedOwned": [
+          "Mel"
+        ],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "active": [
+        "HS",
+        "JZ",
+        "RB",
+        "ARC",
+        "BG",
+        "FR",
+        "SW"
+      ],
+      "near": [
+        "EDM",
+        "CHO",
+        "MGR"
+      ],
+      "score": 7,
+      "cards": [
+        {
+          "kind": "best",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Ashe",
+            "Garen",
+            "Leona"
+          ],
+          "score": 7
+        }
+      ],
+      "swaps": [
+        {
+          "out": [
+            "Ashe",
+            "Leona"
+          ],
+          "inn": [
+            "Viego",
+            "Briar"
+          ],
+          "score": 9
+        },
+        {
+          "out": [
+            "KSante",
+            "Ashe"
+          ],
+          "inn": [
+            "Viego",
+            "Yone"
+          ],
+          "score": 9
+        },
+        {
+          "out": [
+            "Ashe",
+            "Garen"
+          ],
+          "inn": [
+            "Ekko",
+            "Vi"
+          ],
+          "score": 9
+        },
+        {
+          "out": [
+            "Jax",
+            "Leona"
+          ],
+          "inn": [
+            "Nasus",
+            "Renata"
+          ],
+          "score": 9
+        }
+      ],
+      "timedOut": false
+    },
+    {
+      "name": "Every unit locked with no solution",
+      "state": {
+        "col": [],
+        "noCol": false,
+        "stars": {},
+        "owned": [
+          "Mel",
+          "Swain",
+          "Galio",
+          "Bard",
+          "Jax",
+          "KSante",
+          "Ashe",
+          "Garen",
+          "Leona"
+        ],
+        "lockedOwned": [
+          "Mel",
+          "Swain",
+          "Galio",
+          "Bard",
+          "Jax",
+          "KSante",
+          "Ashe",
+          "Garen",
+          "Leona"
+        ],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "active": [
+        "HS",
+        "JZ",
+        "RB",
+        "ARC",
+        "BG",
+        "FR",
+        "SW"
+      ],
+      "near": [
+        "EDM",
+        "CHO",
+        "MGR"
+      ],
+      "score": 7,
+      "cards": [
+        {
+          "kind": "best",
+          "heroes": [
+            "Mel",
+            "Swain",
+            "Galio",
+            "Bard",
+            "Jax",
+            "KSante",
+            "Ashe",
+            "Garen",
+            "Leona"
+          ],
+          "score": 7
+        }
+      ],
+      "swaps": [],
+      "timedOut": false
+    },
+    {
+      "name": "Over capacity",
+      "state": {
+        "col": [],
+        "noCol": false,
+        "stars": {},
+        "owned": [
+          "Renata",
+          "Viego",
+          "Vlad",
+          "Mel",
+          "Leona",
+          "KSante",
+          "Ahri",
+          "Bard",
+          "Smeech",
+          "Sona"
+        ],
+        "lockedOwned": [],
+        "extra": 0,
+        "emblems": [],
+        "unlocked": []
+      },
+      "active": [
+        "HS",
+        "CLA",
+        "JZ",
+        "RB",
+        "ARC",
+        "BG",
+        "CHO",
+        "SLY"
+      ],
+      "near": [
+        "KDA",
+        "MGR",
+        "SW"
+      ],
+      "score": 8,
+      "cards": [],
+      "swaps": [],
+      "timedOut": false
+    }
+  ],
+  "codes": {
+    "lineup": [
+      "Renata",
+      "Viego",
+      "Vlad",
+      "Mel",
+      "Leona",
+      "KSante",
+      "Ahri",
+      "Bard",
+      "Smeech",
+      "Sona"
+    ],
+    "encoded": {
+      "code": "0242343943a4194124113e93f442a42cTFTSet19",
+      "skip": []
+    },
+    "parsed": {
+      "ids": [
+        "Renata",
+        "Viego",
+        "Vlad",
+        "Mel",
+        "Leona",
+        "KSante",
+        "Ahri",
+        "Bard",
+        "Smeech",
+        "Sona"
+      ],
+      "unknown": 0,
+      "set": "TFTSet19"
+    }
+  }
+}

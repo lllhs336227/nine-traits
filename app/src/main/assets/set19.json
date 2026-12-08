@@ -1,0 +1,2562 @@
+{
+  "season": 19,
+  "source": "https://smeech9.pages.dev/",
+  "heroes": [
+    {
+      "id": "Elise",
+      "names": [
+        "伊莉絲",
+        "伊莉丝",
+        "Elise"
+      ],
+      "cost": 1,
+      "traits": [
+        "IS",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1021
+    },
+    {
+      "id": "Gnar",
+      "names": [
+        "吶兒",
+        "纳尔",
+        "Gnar"
+      ],
+      "cost": 1,
+      "traits": [
+        "PK",
+        "TS"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1026
+    },
+    {
+      "id": "Katarina",
+      "names": [
+        "卡特蓮娜",
+        "卡特琳娜",
+        "Katarina"
+      ],
+      "cost": 1,
+      "traits": [
+        "CLA",
+        "SLY"
+      ],
+      "unlockable": false,
+      "aliases": "卡特 不祥之刃",
+      "code": 1036
+    },
+    {
+      "id": "Kayn",
+      "names": [
+        "慨影",
+        "凯隐",
+        "Kayn"
+      ],
+      "cost": 1,
+      "traits": [
+        "HS",
+        "SLY"
+      ],
+      "unlockable": false,
+      "aliases": "凯隐 影流",
+      "code": 1038
+    },
+    {
+      "id": "Kennen",
+      "names": [
+        "凱能",
+        "凯南",
+        "Kennen"
+      ],
+      "cost": 1,
+      "traits": [
+        "TD",
+        "BG"
+      ],
+      "unlockable": false,
+      "aliases": "凱南 凯南 凱能",
+      "code": 1039
+    },
+    {
+      "id": "Lillia",
+      "names": [
+        "莉莉亞",
+        "莉莉娅",
+        "Lillia"
+      ],
+      "cost": 1,
+      "traits": [
+        "KDA",
+        "BG"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1043
+    },
+    {
+      "id": "Neeko",
+      "names": [
+        "妮可",
+        "妮蔻",
+        "Neeko"
+      ],
+      "cost": 1,
+      "traits": [
+        "KDA",
+        "ENC",
+        "PRO"
+      ],
+      "unlockable": false,
+      "aliases": "妮蔻",
+      "code": 1052
+    },
+    {
+      "id": "Olaf",
+      "names": [
+        "歐拉夫",
+        "奥拉夫",
+        "Olaf"
+      ],
+      "cost": 1,
+      "traits": [
+        "PK",
+        "RK",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1095
+    },
+    {
+      "id": "Sett",
+      "names": [
+        "賽特",
+        "瑟提",
+        "Sett"
+      ],
+      "cost": 1,
+      "traits": [
+        "HS",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "腕豪",
+      "code": 1064
+    },
+    {
+      "id": "Taric",
+      "names": [
+        "塔里克",
+        "塔里克",
+        "Taric"
+      ],
+      "cost": 1,
+      "traits": [
+        "BP",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1072
+    },
+    {
+      "id": "Varus",
+      "names": [
+        "法洛士",
+        "韦鲁斯",
+        "Varus"
+      ],
+      "cost": 1,
+      "traits": [
+        "RK",
+        "ENC"
+      ],
+      "unlockable": false,
+      "aliases": "韋魯斯 韦鲁斯",
+      "code": 1078
+    },
+    {
+      "id": "Yunara",
+      "names": [
+        "尤娜拉",
+        "芸阿娜",
+        "Yunara"
+      ],
+      "cost": 1,
+      "traits": [
+        "IS",
+        "SW"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1088
+    },
+    {
+      "id": "Ziggs",
+      "names": [
+        "希格斯",
+        "吉格斯",
+        "Ziggs"
+      ],
+      "cost": 1,
+      "traits": [
+        "HP",
+        "ARC",
+        "SW"
+      ],
+      "unlockable": false,
+      "aliases": "炸彈人 炸弹人",
+      "code": 1092
+    },
+    {
+      "id": "Zoe",
+      "names": [
+        "柔依",
+        "佐伊",
+        "Zoe"
+      ],
+      "cost": 1,
+      "traits": [
+        "BP",
+        "ARC"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1093
+    },
+    {
+      "id": "Kobuko",
+      "names": [
+        "柯布柯",
+        "可酷伯",
+        "Kobuko"
+      ],
+      "cost": 1,
+      "traits": [
+        "HP",
+        "FR"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1040
+    },
+    {
+      "id": "Annie",
+      "names": [
+        "安妮",
+        "安妮",
+        "Annie"
+      ],
+      "cost": 2,
+      "traits": [
+        "IS",
+        "ARC",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "火女",
+      "code": 1008
+    },
+    {
+      "id": "Camille",
+      "names": [
+        "卡蜜兒",
+        "卡蜜尔",
+        "Camille"
+      ],
+      "cost": 2,
+      "traits": [
+        "RK",
+        "SLY"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1016
+    },
+    {
+      "id": "Ezreal",
+      "names": [
+        "伊澤瑞爾",
+        "伊泽瑞尔",
+        "Ezreal"
+      ],
+      "cost": 2,
+      "traits": [
+        "HS",
+        "ENC"
+      ],
+      "unlockable": false,
+      "aliases": "ez 探險家 探险家 伊澤 伊泽",
+      "code": 1023
+    },
+    {
+      "id": "Gragas",
+      "names": [
+        "古拉格斯",
+        "古拉加斯",
+        "Gragas"
+      ],
+      "cost": 2,
+      "traits": [
+        "KDA",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "酒桶",
+      "code": 1027
+    },
+    {
+      "id": "Illaoi",
+      "names": [
+        "伊羅旖",
+        "俄洛伊",
+        "Illaoi"
+      ],
+      "cost": 2,
+      "traits": [
+        "IB",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1029
+    },
+    {
+      "id": "Jax",
+      "names": [
+        "賈克斯",
+        "贾克斯",
+        "Jax"
+      ],
+      "cost": 2,
+      "traits": [
+        "EDM",
+        "BG",
+        "SW"
+      ],
+      "unlockable": false,
+      "aliases": "武器 武器大師 武器大师",
+      "code": 1031
+    },
+    {
+      "id": "Karthus",
+      "names": [
+        "卡爾瑟斯",
+        "卡尔萨斯",
+        "Karthus"
+      ],
+      "cost": 2,
+      "traits": [
+        "PK",
+        "ARC"
+      ],
+      "unlockable": false,
+      "aliases": "死歌",
+      "code": 1035
+    },
+    {
+      "id": "Lucian",
+      "names": [
+        "路西恩",
+        "卢锡安",
+        "Lucian"
+      ],
+      "cost": 2,
+      "traits": [
+        "JZ",
+        "HIT",
+        "ENC"
+      ],
+      "unlockable": false,
+      "aliases": "聖槍 圣枪 奶爸",
+      "code": 1045
+    },
+    {
+      "id": "Lux",
+      "names": [
+        "拉克絲",
+        "拉克丝",
+        "Lux"
+      ],
+      "cost": 2,
+      "traits": [
+        "IS",
+        "PRO"
+      ],
+      "unlockable": false,
+      "aliases": "光輝 光辉",
+      "code": 1047
+    },
+    {
+      "id": "Nasus",
+      "names": [
+        "納瑟斯",
+        "内瑟斯",
+        "Nasus"
+      ],
+      "cost": 2,
+      "traits": [
+        "CLA",
+        "BG"
+      ],
+      "unlockable": false,
+      "aliases": "狗頭 狗头",
+      "code": null
+    },
+    {
+      "id": "Qiyana",
+      "names": [
+        "姬亞娜",
+        "奇亚娜",
+        "Qiyana"
+      ],
+      "cost": 2,
+      "traits": [
+        "TD",
+        "REN"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1057
+    },
+    {
+      "id": "Renata",
+      "names": [
+        "睿娜妲．格萊斯克",
+        "烈娜塔·戈拉斯克",
+        "Renata Glasc"
+      ],
+      "cost": 2,
+      "traits": [
+        "CLA",
+        "CHO"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1059
+    },
+    {
+      "id": "Renekton",
+      "names": [
+        "雷尼克頓",
+        "雷克顿",
+        "Renekton"
+      ],
+      "cost": 2,
+      "traits": [
+        "BP",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1060
+    },
+    {
+      "id": "Ashe",
+      "names": [
+        "艾希",
+        "艾希",
+        "Ashe"
+      ],
+      "cost": 2,
+      "traits": [
+        "BP",
+        "SW"
+      ],
+      "unlockable": true,
+      "aliases": "寒冰",
+      "code": 1010
+    },
+    {
+      "id": "Lulu",
+      "names": [
+        "露璐",
+        "璐璐",
+        "Lulu"
+      ],
+      "cost": 2,
+      "traits": [
+        "HP",
+        "CHO"
+      ],
+      "unlockable": true,
+      "aliases": "璐璐",
+      "code": 1046
+    },
+    {
+      "id": "Samira",
+      "names": [
+        "煞蜜拉",
+        "莎弥拉",
+        "Samira"
+      ],
+      "cost": 2,
+      "traits": [
+        "CLA",
+        "REN",
+        "TS"
+      ],
+      "unlockable": true,
+      "aliases": "莎弥拉 煞蜜拉",
+      "code": 1061
+    },
+    {
+      "id": "Seraphine",
+      "names": [
+        "瑟菈紛",
+        "萨勒芬妮",
+        "Seraphine"
+      ],
+      "cost": 2,
+      "traits": [
+        "INDIE"
+      ],
+      "unlockable": true,
+      "aliases": "萨勒芬妮 星籟",
+      "code": 1063
+    },
+    {
+      "id": "Tristana",
+      "names": [
+        "崔絲塔娜",
+        "崔丝塔娜",
+        "Tristana"
+      ],
+      "cost": 2,
+      "traits": [
+        "HP",
+        "HIT"
+      ],
+      "unlockable": true,
+      "aliases": "小炮",
+      "code": 1076
+    },
+    {
+      "id": "Amumu",
+      "names": [
+        "阿姆姆",
+        "阿木木",
+        "Amumu"
+      ],
+      "cost": 3,
+      "traits": [
+        "EMO"
+      ],
+      "unlockable": false,
+      "aliases": "木木",
+      "code": 1007
+    },
+    {
+      "id": "Bard",
+      "names": [
+        "巴德",
+        "巴德",
+        "Bard"
+      ],
+      "cost": 3,
+      "traits": [
+        "JZ",
+        "SW"
+      ],
+      "unlockable": false,
+      "aliases": "星界游神",
+      "code": 1012
+    },
+    {
+      "id": "Braum",
+      "names": [
+        "布郎姆",
+        "布隆",
+        "Braum"
+      ],
+      "cost": 3,
+      "traits": [
+        "IB",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1014
+    },
+    {
+      "id": "Briar",
+      "names": [
+        "布蕾爾",
+        "贝蕾亚",
+        "Briar"
+      ],
+      "cost": 3,
+      "traits": [
+        "IS",
+        "SLY"
+      ],
+      "unlockable": false,
+      "aliases": "贝蕾亚 布蕾爾",
+      "code": 1015
+    },
+    {
+      "id": "Draven",
+      "names": [
+        "達瑞文",
+        "德莱文",
+        "Draven"
+      ],
+      "cost": 3,
+      "traits": [
+        "IB",
+        "TS"
+      ],
+      "unlockable": false,
+      "aliases": "德萊文 德莱文 抓斧",
+      "code": 1018
+    },
+    {
+      "id": "Ekko",
+      "names": [
+        "艾克",
+        "艾克",
+        "Ekko"
+      ],
+      "cost": 3,
+      "traits": [
+        "TD",
+        "JUG",
+        "PRO"
+      ],
+      "unlockable": false,
+      "aliases": "時間刺客 时间刺客",
+      "code": 1020
+    },
+    {
+      "id": "Galio",
+      "names": [
+        "加里歐",
+        "加里奥",
+        "Galio"
+      ],
+      "cost": 3,
+      "traits": [
+        "JZ",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "城牆 城墙 石像鬼",
+      "code": 1024
+    },
+    {
+      "id": "KSante",
+      "names": [
+        "卡桑帝",
+        "奎桑提",
+        "K'Sante"
+      ],
+      "cost": 3,
+      "traits": [
+        "HS",
+        "BG"
+      ],
+      "unlockable": false,
+      "aliases": "奎桑提 ks",
+      "code": 1041
+    },
+    {
+      "id": "Kaisa",
+      "names": [
+        "凱莎",
+        "卡莎",
+        "Kai'Sa"
+      ],
+      "cost": 3,
+      "traits": [
+        "KDA",
+        "TS"
+      ],
+      "unlockable": false,
+      "aliases": "卡莎 虛空之女",
+      "code": 1034
+    },
+    {
+      "id": "Malzahar",
+      "names": [
+        "馬爾札哈",
+        "玛尔扎哈",
+        "Malzahar"
+      ],
+      "cost": 3,
+      "traits": [
+        "COMP",
+        "PRO"
+      ],
+      "unlockable": false,
+      "aliases": "螞蚱 蚂蚱 先知",
+      "code": 1048
+    },
+    {
+      "id": "Senna",
+      "names": [
+        "姍娜",
+        "赛娜",
+        "Senna"
+      ],
+      "cost": 3,
+      "traits": [
+        "TD",
+        "HIT"
+      ],
+      "unlockable": false,
+      "aliases": "賽娜 赛娜",
+      "code": 1062
+    },
+    {
+      "id": "Swain",
+      "names": [
+        "斯溫",
+        "斯维因",
+        "Swain"
+      ],
+      "cost": 3,
+      "traits": [
+        "RK",
+        "ARC",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "烏鴉 乌鸦",
+      "code": 1069
+    },
+    {
+      "id": "Syndra",
+      "names": [
+        "星朵拉",
+        "辛德拉",
+        "Syndra"
+      ],
+      "cost": 3,
+      "traits": [
+        "BP",
+        "CHO"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1070
+    },
+    {
+      "id": "Viego",
+      "names": [
+        "維爾戈",
+        "佛耶戈",
+        "Viego"
+      ],
+      "cost": 3,
+      "traits": [
+        "PK",
+        "CHO",
+        "SLY"
+      ],
+      "unlockable": false,
+      "aliases": "破敗王 破败王",
+      "code": 1081
+    },
+    {
+      "id": "Evelynn",
+      "names": [
+        "伊芙琳",
+        "伊芙琳",
+        "Evelynn"
+      ],
+      "cost": 3,
+      "traits": [
+        "KDA",
+        "REN"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1022
+    },
+    {
+      "id": "Tibbers",
+      "names": [
+        "泰貝爾",
+        "提伯斯",
+        "Tibbers"
+      ],
+      "cost": 3,
+      "traits": [
+        "IS",
+        "BG"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1075
+    },
+    {
+      "id": "Ahri",
+      "names": [
+        "阿璃",
+        "阿狸",
+        "Ahri"
+      ],
+      "cost": 4,
+      "traits": [
+        "KDA",
+        "CHO"
+      ],
+      "unlockable": false,
+      "aliases": "狐狸 九尾",
+      "code": 1001
+    },
+    {
+      "id": "Aurora",
+      "names": [
+        "歐羅拉",
+        "阿萝拉",
+        "Aurora"
+      ],
+      "cost": 4,
+      "traits": [
+        "IS",
+        "REN"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1011
+    },
+    {
+      "id": "Garen",
+      "names": [
+        "蓋倫",
+        "盖伦",
+        "Garen"
+      ],
+      "cost": 4,
+      "traits": [
+        "SYNTH",
+        "CHO"
+      ],
+      "unlockable": false,
+      "aliases": "德瑪 德玛 大寶劍 大宝剑",
+      "code": 1025
+    },
+    {
+      "id": "Graves",
+      "names": [
+        "葛雷夫",
+        "格雷福斯",
+        "Graves"
+      ],
+      "cost": 4,
+      "traits": [
+        "BP",
+        "REN"
+      ],
+      "unlockable": false,
+      "aliases": "男槍 男枪 葛雷夫 格雷福斯",
+      "code": 1097
+    },
+    {
+      "id": "Jhin",
+      "names": [
+        "燼",
+        "烬",
+        "Jhin"
+      ],
+      "cost": 4,
+      "traits": [
+        "CLA",
+        "ENC"
+      ],
+      "unlockable": false,
+      "aliases": "戲命師 戏命师",
+      "code": 1032
+    },
+    {
+      "id": "Leona",
+      "names": [
+        "雷歐娜",
+        "蕾欧娜",
+        "Leona"
+      ],
+      "cost": 4,
+      "traits": [
+        "KDA",
+        "BG",
+        "MGR"
+      ],
+      "unlockable": false,
+      "aliases": "日女",
+      "code": 1042
+    },
+    {
+      "id": "Locke",
+      "names": [
+        "洛克",
+        "洛克",
+        "Locke"
+      ],
+      "cost": 4,
+      "traits": [
+        "RK",
+        "SW"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1044
+    },
+    {
+      "id": "Mel",
+      "names": [
+        "梅爾",
+        "梅尔",
+        "Mel"
+      ],
+      "cost": 4,
+      "traits": [
+        "RB",
+        "ARC"
+      ],
+      "unlockable": false,
+      "aliases": "梅爾 梅尔",
+      "code": 1049
+    },
+    {
+      "id": "Shyvana",
+      "names": [
+        "希瓦娜",
+        "希瓦娜",
+        "Shyvana"
+      ],
+      "cost": 4,
+      "traits": [
+        "IS",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1065
+    },
+    {
+      "id": "Xayah",
+      "names": [
+        "剎雅",
+        "霞",
+        "Xayah"
+      ],
+      "cost": 4,
+      "traits": [
+        "GF",
+        "HIT"
+      ],
+      "unlockable": false,
+      "aliases": "逆羽",
+      "code": 1084
+    },
+    {
+      "id": "Yone",
+      "names": [
+        "犽凝",
+        "永恩",
+        "Yone"
+      ],
+      "cost": 4,
+      "traits": [
+        "HS",
+        "SLY"
+      ],
+      "unlockable": false,
+      "aliases": "永恩 犽凝 哥哥",
+      "code": 1086
+    },
+    {
+      "id": "Yorick",
+      "names": [
+        "約瑞科",
+        "约里克",
+        "Yorick"
+      ],
+      "cost": 4,
+      "traits": [
+        "PK",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1087
+    },
+    {
+      "id": "Yuumi",
+      "names": [
+        "悠咪",
+        "悠米",
+        "Yuumi"
+      ],
+      "cost": 4,
+      "traits": [
+        "IB",
+        "ENC"
+      ],
+      "unlockable": false,
+      "aliases": "貓咪 猫咪",
+      "code": 1089
+    },
+    {
+      "id": "Alistar",
+      "names": [
+        "亞歷斯塔",
+        "阿利斯塔",
+        "Alistar"
+      ],
+      "cost": 4,
+      "traits": [
+        "COUNTRY"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1005
+    },
+    {
+      "id": "Alune",
+      "names": [
+        "亞盧妮",
+        "拉露恩",
+        "Alune"
+      ],
+      "cost": 4,
+      "traits": [
+        "HS",
+        "MGR",
+        "PRO"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1006
+    },
+    {
+      "id": "Jinx",
+      "names": [
+        "吉茵珂絲",
+        "金克丝",
+        "Jinx"
+      ],
+      "cost": 4,
+      "traits": [
+        "IS",
+        "HIT"
+      ],
+      "unlockable": true,
+      "aliases": "金克絲 金克丝 爆爆",
+      "code": 1033
+    },
+    {
+      "id": "Kayle",
+      "names": [
+        "凱爾",
+        "凯尔",
+        "Kayle"
+      ],
+      "cost": 4,
+      "traits": [
+        "PK",
+        "SW"
+      ],
+      "unlockable": true,
+      "aliases": "天使",
+      "code": 1037
+    },
+    {
+      "id": "Thresh",
+      "names": [
+        "瑟雷西",
+        "锤石",
+        "Thresh"
+      ],
+      "cost": 4,
+      "traits": [
+        "CLA",
+        "FR"
+      ],
+      "unlockable": true,
+      "aliases": "錘石 锤石",
+      "code": 1074
+    },
+    {
+      "id": "Vayne",
+      "names": [
+        "汎",
+        "薇恩",
+        "Vayne"
+      ],
+      "cost": 4,
+      "traits": [
+        "RK",
+        "TS"
+      ],
+      "unlockable": true,
+      "aliases": "薇恩 汎 vn",
+      "code": 1079
+    },
+    {
+      "id": "Wukong",
+      "names": [
+        "悟空",
+        "孙悟空",
+        "Wukong"
+      ],
+      "cost": 4,
+      "traits": [
+        "GF"
+      ],
+      "unlockable": true,
+      "aliases": "猴子 孫悟空 孙悟空",
+      "code": 1083
+    },
+    {
+      "id": "Yasuo",
+      "names": [
+        "犽宿",
+        "亚索",
+        "Yasuo"
+      ],
+      "cost": 4,
+      "traits": [
+        "TD",
+        "SLY"
+      ],
+      "unlockable": true,
+      "aliases": "快樂風男 快乐风男 風男 风男 疾風劍豪 疾风剑豪",
+      "code": 1085
+    },
+    {
+      "id": "Zac",
+      "names": [
+        "札克",
+        "扎克",
+        "Zac"
+      ],
+      "cost": 4,
+      "traits": [
+        "BP",
+        "JUG"
+      ],
+      "unlockable": true,
+      "aliases": "史萊姆 史莱姆",
+      "code": 1090
+    },
+    {
+      "id": "Mundo",
+      "names": [
+        "蒙多醫生",
+        "蒙多医生",
+        "Dr. Mundo"
+      ],
+      "cost": 5,
+      "traits": [
+        "RECORD",
+        "MGR"
+      ],
+      "unlockable": false,
+      "aliases": "蒙多",
+      "code": 1019
+    },
+    {
+      "id": "MF",
+      "names": [
+        "好運姐",
+        "厄运小姐",
+        "Miss Fortune"
+      ],
+      "cost": 5,
+      "traits": [
+        "BIT",
+        "HIT"
+      ],
+      "unlockable": false,
+      "aliases": "女槍 女枪 賞金 赏金 好運姐 好运姐",
+      "code": 1050
+    },
+    {
+      "id": "Nidalee",
+      "names": [
+        "奈德麗",
+        "奈德丽",
+        "Nidalee"
+      ],
+      "cost": 5,
+      "traits": [
+        "MARIA",
+        "CHO"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1053
+    },
+    {
+      "id": "Nunu",
+      "names": [
+        "努努和威朗普",
+        "努努和威朗普",
+        "Nunu & Willump"
+      ],
+      "cost": 5,
+      "traits": [
+        "DISCO",
+        "FR"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1054
+    },
+    {
+      "id": "Rell",
+      "names": [
+        "銳兒",
+        "芮尔",
+        "Rell"
+      ],
+      "cost": 5,
+      "traits": [
+        "RB",
+        "BEAT"
+      ],
+      "unlockable": false,
+      "aliases": "芮尔",
+      "code": 1058
+    },
+    {
+      "id": "TF",
+      "names": [
+        "逆命",
+        "崔斯特",
+        "Twisted Fate"
+      ],
+      "cost": 5,
+      "traits": [
+        "TANGO",
+        "TS"
+      ],
+      "unlockable": false,
+      "aliases": "卡牌 卡牌大師 卡牌大师 逆命 崔斯特",
+      "code": 1077
+    },
+    {
+      "id": "Vi",
+      "names": [
+        "菲艾",
+        "蔚",
+        "Vi"
+      ],
+      "cost": 5,
+      "traits": [
+        "EDM",
+        "JUG"
+      ],
+      "unlockable": false,
+      "aliases": "蔚 菲艾",
+      "code": 1080
+    },
+    {
+      "id": "Zeri",
+      "names": [
+        "婕莉",
+        "泽丽",
+        "Zeri"
+      ],
+      "cost": 5,
+      "traits": [
+        "GOTH",
+        "SW"
+      ],
+      "unlockable": false,
+      "aliases": "",
+      "code": 1091
+    },
+    {
+      "id": "AkaliK",
+      "names": [
+        "阿卡莉(K/DA)",
+        "阿卡丽（K/DA）",
+        "Akali (K/DA)"
+      ],
+      "cost": 5,
+      "traits": [
+        "KDA"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1004
+    },
+    {
+      "id": "AkaliT",
+      "names": [
+        "阿卡莉(真傷)",
+        "阿卡丽（真实伤害）",
+        "Akali (True Damage)"
+      ],
+      "cost": 5,
+      "traits": [
+        "TD",
+        "FREE"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1002
+    },
+    {
+      "id": "Aphelios",
+      "names": [
+        "亞菲利歐",
+        "厄斐琉斯",
+        "Aphelios"
+      ],
+      "cost": 5,
+      "traits": [
+        "HS"
+      ],
+      "unlockable": true,
+      "aliases": "厄斐琉斯 月男",
+      "code": 1009
+    },
+    {
+      "id": "Gwen",
+      "names": [
+        "關",
+        "格温",
+        "Gwen"
+      ],
+      "cost": 5,
+      "traits": [
+        "IS",
+        "MELO"
+      ],
+      "unlockable": true,
+      "aliases": "格溫 格温",
+      "code": 1028
+    },
+    {
+      "id": "Morde",
+      "names": [
+        "魔鬥凱薩",
+        "莫德凯撒",
+        "Mordekaiser"
+      ],
+      "cost": 5,
+      "traits": [
+        "PK"
+      ],
+      "unlockable": true,
+      "aliases": "鐵男 铁男 莫德凯撒",
+      "code": null
+    },
+    {
+      "id": "Pyke",
+      "names": [
+        "派克",
+        "派克",
+        "Pyke"
+      ],
+      "cost": 5,
+      "traits": [
+        "RK",
+        "REN"
+      ],
+      "unlockable": true,
+      "aliases": "血港鬼影",
+      "code": 1056
+    },
+    {
+      "id": "Taliyah",
+      "names": [
+        "塔莉雅",
+        "塔莉垭",
+        "Taliyah"
+      ],
+      "cost": 5,
+      "traits": [
+        "BP",
+        "ENC"
+      ],
+      "unlockable": true,
+      "aliases": "岩雀",
+      "code": 1071
+    },
+    {
+      "id": "Teemo",
+      "names": [
+        "提摩",
+        "提莫",
+        "Teemo"
+      ],
+      "cost": 5,
+      "traits": [
+        "HP",
+        "HYPE"
+      ],
+      "unlockable": true,
+      "aliases": "提摩 提莫 蘑菇",
+      "code": 1073
+    },
+    {
+      "id": "Vlad",
+      "names": [
+        "弗拉迪米爾",
+        "弗拉基米尔",
+        "Vladimir"
+      ],
+      "cost": 5,
+      "traits": [
+        "CLA",
+        "ARC"
+      ],
+      "unlockable": true,
+      "aliases": "吸血鬼 血鬼",
+      "code": 1082
+    },
+    {
+      "id": "Janna",
+      "names": [
+        "珍娜",
+        "迦娜",
+        "Janna"
+      ],
+      "cost": 5,
+      "traits": [
+        "GF",
+        "WIND",
+        "PRO"
+      ],
+      "unlockable": true,
+      "aliases": "風女 风女",
+      "code": 1030
+    },
+    {
+      "id": "LeeSin",
+      "names": [
+        "李星",
+        "李青",
+        "Lee Sin"
+      ],
+      "cost": 5,
+      "traits": [
+        "GF"
+      ],
+      "unlockable": true,
+      "aliases": "瞎子 盲僧 李星 李青",
+      "code": 1103
+    },
+    {
+      "id": "Rakan",
+      "names": [
+        "銳空",
+        "洛",
+        "Rakan"
+      ],
+      "cost": 7,
+      "traits": [
+        "BOY",
+        "CHO"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1096
+    },
+    {
+      "id": "Smeech",
+      "names": [
+        "斯米奇",
+        "史密奇",
+        "Smeech"
+      ],
+      "cost": 7,
+      "traits": [
+        "JZ",
+        "SLY"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1066
+    },
+    {
+      "id": "Sona",
+      "names": [
+        "索娜",
+        "娑娜",
+        "Sona"
+      ],
+      "cost": 7,
+      "traits": [
+        "PRODUCER",
+        "COL"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1068
+    },
+    {
+      "id": "Baron",
+      "names": [
+        "巴龍納什",
+        "纳什男爵",
+        "Baron Nashor"
+      ],
+      "cost": 7,
+      "traits": [
+        "MONSTER"
+      ],
+      "unlockable": true,
+      "aliases": "",
+      "code": 1013
+    }
+  ],
+  "traits": [
+    {
+      "id": "IS",
+      "names": [
+        "Ionic Spark",
+        "离子火花",
+        "Ionic Spark"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "KDA",
+      "names": [
+        "K/DA",
+        "K/DA",
+        "K/DA"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "TD",
+      "names": [
+        "True Damage",
+        "真实伤害",
+        "True Damage"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "HS",
+      "names": [
+        "心鋼之聲",
+        "心之钢",
+        "Heartsteel"
+      ],
+      "min": 1,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "PK",
+      "names": [
+        "殺五社",
+        "五杀乐队",
+        "Pentakill"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "BP",
+      "names": [
+        "海灘流行樂",
+        "海之歌",
+        "Beach Pop"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "CLA",
+      "names": [
+        "古典樂",
+        "古典乐",
+        "Classical"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "RK",
+      "names": [
+        "搖滾樂",
+        "摇滚恶魔",
+        "Rock"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "HP",
+      "names": [
+        "超流行",
+        "高能流行",
+        "Hyperpop"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "GF",
+      "names": [
+        "古風",
+        "国风",
+        "Gu Feng"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": false
+    },
+    {
+      "id": "IB",
+      "names": [
+        "IllBeats",
+        "大触打击乐",
+        "Illbeats"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "JZ",
+      "names": [
+        "爵士樂",
+        "爵士乐",
+        "Jazz"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "RB",
+      "names": [
+        "節奏藍調",
+        "R&B",
+        "R&B"
+      ],
+      "min": 1,
+      "scoring": true,
+      "emblem": false
+    },
+    {
+      "id": "EDM",
+      "names": [
+        "電子舞曲",
+        "电子舞曲",
+        "EDM"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": false
+    },
+    {
+      "id": "ARC",
+      "names": [
+        "奧術大師",
+        "法师",
+        "Arcanist"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "BG",
+      "names": [
+        "保鑣",
+        "护卫",
+        "Bodyguard"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "CHO",
+      "names": [
+        "編舞者",
+        "编舞师",
+        "Choreographer"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "COL",
+      "names": [
+        "合作",
+        "合奏",
+        "Collab"
+      ],
+      "min": 3,
+      "scoring": true,
+      "emblem": false
+    },
+    {
+      "id": "ENC",
+      "names": [
+        "要不要來首安可曲",
+        "安可",
+        "Encore"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": false
+    },
+    {
+      "id": "FR",
+      "names": [
+        "主唱",
+        "主唱",
+        "Frontman"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "HIT",
+      "names": [
+        "金曲製造機",
+        "音乐制作人",
+        "Hitmaker"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "JUG",
+      "names": [
+        "重裝戰士",
+        "主宰",
+        "Juggernaut"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "MGR",
+      "names": [
+        "經紀人",
+        "经纪人",
+        "Manager"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "PRO",
+      "names": [
+        "不世之才",
+        "天才",
+        "Prodigy"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "REN",
+      "names": [
+        "叛徒",
+        "非主流",
+        "Renegade"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "SLY",
+      "names": [
+        "殺戮者",
+        "舞者",
+        "Slayer"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "SW",
+      "names": [
+        "迅捷先鋒",
+        "迅击鼓手",
+        "Swiftstriker"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": true
+    },
+    {
+      "id": "TS",
+      "names": [
+        "炫技射手",
+        "花式射手",
+        "Trickshot"
+      ],
+      "min": 2,
+      "scoring": true,
+      "emblem": false
+    },
+    {
+      "id": "BIT",
+      "names": [
+        "8-Bit",
+        "8比特音乐",
+        "8-Bit"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "BEAT",
+      "names": [
+        "節奏大師",
+        "节奏大师",
+        "Beat Master"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "BOY",
+      "names": [
+        "男團",
+        "幻翎BOYS",
+        "Boy Band"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "COMP",
+      "names": [
+        "作曲家",
+        "作曲家",
+        "Composer"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "COUNTRY",
+      "names": [
+        "鄉村音樂",
+        "乡村音乐",
+        "Country"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "DISCO",
+      "names": [
+        "迪斯可",
+        "迪斯科",
+        "Disco"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "EMO",
+      "names": [
+        "情緒搖滾",
+        "EMO",
+        "Emo"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "FREE",
+      "names": [
+        "自由發揮",
+        "说唱女王",
+        "Freestyle"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "GOTH",
+      "names": [
+        "哥特",
+        "哥特",
+        "Goth"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "HYPE",
+      "names": [
+        "熱潮製造者",
+        "气氛大王",
+        "Hype Man"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "INDIE",
+      "names": [
+        "硬地音樂",
+        "独立音乐人",
+        "Indie"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "MARIA",
+      "names": [
+        "流浪樂手",
+        "马里亚奇",
+        "Mariachi"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "MELO",
+      "names": [
+        "旋律之心",
+        "灵罗吉他",
+        "Melodic Heart"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "MONSTER",
+      "names": [
+        "一怪樂團",
+        "一只怪乐团",
+        "One Monster Band"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "PRODUCER",
+      "names": [
+        "製作人",
+        "音乐总监",
+        "Producer"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "RECORD",
+      "names": [
+        "音樂界巨頭",
+        "唱片大亨",
+        "Record Mogul"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "SYNTH",
+      "names": [
+        "合成波",
+        "合成器浪潮",
+        "Synthwave"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "TANGO",
+      "names": [
+        "探戈",
+        "探戈",
+        "Tango"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    },
+    {
+      "id": "WIND",
+      "names": [
+        "風之女神",
+        "乐风仙子",
+        "Windblessed"
+      ],
+      "min": 1,
+      "scoring": false,
+      "emblem": false
+    }
+  ],
+  "families": [
+    {
+      "id": "bard",
+      "names": [
+        "巴德與賈克斯",
+        "巴德与贾克斯",
+        "Bard & Jax"
+      ],
+      "variants": [
+        "bard"
+      ]
+    },
+    {
+      "id": "ez",
+      "names": [
+        "伊澤瑞爾與路西恩",
+        "伊泽瑞尔与卢锡安",
+        "Ezreal & Lucian"
+      ],
+      "variants": [
+        "ez",
+        "ezmf",
+        "ezxy"
+      ]
+    },
+    {
+      "id": "ion",
+      "names": [
+        "拉克絲與布蕾爾",
+        "拉克丝与贝蕾亚",
+        "Lux & Briar"
+      ],
+      "variants": [
+        "ion",
+        "ionyn"
+      ]
+    },
+    {
+      "id": "kat",
+      "names": [
+        "卡特蓮娜與賽特",
+        "卡特琳娜与瑟提",
+        "Katarina & Sett"
+      ],
+      "variants": [
+        "kat"
+      ]
+    },
+    {
+      "id": "cla",
+      "names": [
+        "古典樂與編舞者",
+        "古典乐与编舞师",
+        "Classical & Choreographer"
+      ],
+      "variants": [
+        "cla"
+      ]
+    }
+  ],
+  "cores": [
+    {
+      "id": "bard",
+      "heroes": [
+        "Mel",
+        "Swain",
+        "Galio",
+        "Bard",
+        "Jax",
+        "KSante"
+      ],
+      "stars": {}
+    },
+    {
+      "id": "ez",
+      "heroes": [
+        "Mel",
+        "Swain",
+        "Galio",
+        "Lucian",
+        "Ezreal",
+        "Senna"
+      ],
+      "stars": {}
+    },
+    {
+      "id": "ezmf",
+      "heroes": [
+        "Mel",
+        "Swain",
+        "Galio",
+        "Lucian",
+        "Ezreal",
+        "MF"
+      ],
+      "stars": {}
+    },
+    {
+      "id": "ezxy",
+      "heroes": [
+        "Mel",
+        "Swain",
+        "Galio",
+        "Lucian",
+        "Ezreal",
+        "Xayah"
+      ],
+      "stars": {}
+    },
+    {
+      "id": "ion",
+      "heroes": [
+        "Mel",
+        "Annie",
+        "Ekko",
+        "Lux",
+        "Briar",
+        "Kayn"
+      ],
+      "stars": {}
+    },
+    {
+      "id": "ionyn",
+      "heroes": [
+        "Mel",
+        "Annie",
+        "Ekko",
+        "Lux",
+        "Briar",
+        "Yone"
+      ],
+      "stars": {}
+    },
+    {
+      "id": "cla",
+      "heroes": [
+        "Mel",
+        "Vlad",
+        "Renata",
+        "Ahri",
+        "Leona",
+        "KSante"
+      ],
+      "stars": {
+        "Ahri": 2
+      }
+    },
+    {
+      "id": "kat",
+      "heroes": [
+        "Mel",
+        "Swain",
+        "Renata",
+        "Katarina",
+        "Viego",
+        "Sett"
+      ],
+      "stars": {}
+    }
+  ],
+  "references": [
+    {
+      "heroes": [
+        "Renata",
+        "Viego",
+        "Vlad",
+        "Mel",
+        "Leona",
+        "KSante",
+        "Ahri",
+        "Bard",
+        "Smeech",
+        "Sona"
+      ],
+      "matches": [
+        "Renata",
+        "Katarina",
+        "Nasus",
+        "Jhin",
+        "Vlad",
+        "Ahri"
+      ]
+    },
+    {
+      "heroes": [
+        "Bard",
+        "Jax",
+        "KSante",
+        "Swain",
+        "Galio",
+        "Mel",
+        "Gragas",
+        "Vi",
+        "Smeech",
+        "Sona"
+      ],
+      "matches": [
+        "Bard",
+        "Galio",
+        "KSante",
+        "Mel",
+        "Vi",
+        "Zeri",
+        "Mundo"
+      ]
+    },
+    {
+      "heroes": [
+        "Galio",
+        "Lucian",
+        "KSante",
+        "Mel",
+        "Vlad",
+        "Nasus",
+        "Jhin",
+        "Thresh",
+        "Smeech",
+        "Sona"
+      ],
+      "matches": [
+        "Jhin",
+        "Nasus",
+        "Ezreal",
+        "Senna",
+        "Xayah",
+        "MF",
+        "Rell"
+      ]
+    }
+  ],
+  "combinations": [
+    [
+      "Taric",
+      "Camille",
+      "Ezreal",
+      "Senna",
+      "Tibbers",
+      "Mundo"
+    ],
+    [
+      "Gnar",
+      "Camille",
+      "Nasus",
+      "Shyvana",
+      "Yuumi"
+    ],
+    [
+      "Kennen",
+      "Sett",
+      "Karthus",
+      "Bard",
+      "Evelynn",
+      "TF"
+    ],
+    [
+      "Lillia",
+      "Karthus",
+      "Camille",
+      "Braum",
+      "Aurora"
+    ],
+    [
+      "Kayn",
+      "Taric",
+      "Renata",
+      "Bard",
+      "Shyvana"
+    ],
+    [
+      "Kennen",
+      "Gnar",
+      "Gragas",
+      "Amumu",
+      "Aurora"
+    ],
+    [
+      "Kayn",
+      "Varus",
+      "Illaoi",
+      "Karthus",
+      "Tibbers",
+      "Graves"
+    ],
+    [
+      "Kayn",
+      "Elise",
+      "Karthus",
+      "Malzahar",
+      "Jhin"
+    ],
+    [
+      "Sett",
+      "Yunara",
+      "Qiyana",
+      "Braum",
+      "Xayah"
+    ],
+    [
+      "Kennen",
+      "Gnar",
+      "Renata",
+      "Ezreal",
+      "Evelynn",
+      "Locke"
+    ],
+    [
+      "Kayn",
+      "Yunara",
+      "Nasus",
+      "Senna",
+      "Evelynn",
+      "Nunu"
+    ],
+    [
+      "Gnar",
+      "Yunara",
+      "Gragas",
+      "Qiyana",
+      "Syndra",
+      "Vlad"
+    ],
+    [
+      "Varus",
+      "Zoe",
+      "Nasus",
+      "Bard",
+      "Draven"
+    ],
+    [
+      "Gnar",
+      "Elise",
+      "Gragas",
+      "Qiyana",
+      "Ezreal",
+      "Jinx"
+    ],
+    [
+      "Katarina",
+      "Lux",
+      "Renekton",
+      "KSante",
+      "Evelynn",
+      "Rell"
+    ],
+    [
+      "Lillia",
+      "Illaoi",
+      "Renata",
+      "Briar",
+      "Mel"
+    ],
+    [
+      "Katarina",
+      "Zoe",
+      "Gragas",
+      "Malzahar",
+      "Garen"
+    ],
+    [
+      "Lillia",
+      "Sett",
+      "Renata",
+      "Draven",
+      "Jinx",
+      "Vi"
+    ],
+    [
+      "Lillia",
+      "Renekton",
+      "Ezreal",
+      "Malzahar",
+      "Jinx",
+      "Zeri"
+    ],
+    [
+      "Katarina",
+      "Yunara",
+      "Renekton",
+      "Draven",
+      "Ahri"
+    ],
+    [
+      "Katarina",
+      "Taric",
+      "Karthus",
+      "Galio",
+      "Xayah"
+    ],
+    [
+      "Sett",
+      "Zoe",
+      "Renata",
+      "Senna",
+      "Tibbers",
+      "Rell"
+    ],
+    [
+      "Yunara",
+      "Zoe",
+      "Illaoi",
+      "KSante",
+      "Jhin"
+    ],
+    [
+      "Varus",
+      "Lux",
+      "Renekton",
+      "Braum",
+      "Garen"
+    ],
+    [
+      "Sett",
+      "Gragas",
+      "Karthus",
+      "Briar",
+      "Yuumi"
+    ],
+    [
+      "Lillia",
+      "Lux",
+      "Qiyana",
+      "Bard",
+      "Yorick"
+    ],
+    [
+      "Elise",
+      "Gragas",
+      "Renata",
+      "Draven",
+      "Graves"
+    ],
+    [
+      "Gnar",
+      "Taric",
+      "Illaoi",
+      "Malzahar",
+      "Ahri"
+    ],
+    [
+      "Katarina",
+      "Varus",
+      "Illaoi",
+      "Senna",
+      "Tibbers",
+      "TF"
+    ],
+    [
+      "Elise",
+      "Zoe",
+      "Nasus",
+      "Braum",
+      "Yone"
+    ],
+    [
+      "Taric",
+      "Varus",
+      "Qiyana",
+      "Briar",
+      "Vayne",
+      "MF"
+    ],
+    [
+      "Lillia",
+      "Yunara",
+      "Ezreal",
+      "Galio",
+      "Garen"
+    ],
+    [
+      "Gnar",
+      "Gragas",
+      "Renekton",
+      "KSante",
+      "Mel"
+    ],
+    [
+      "Kennen",
+      "Karthus",
+      "Renekton",
+      "Draven",
+      "Yone"
+    ],
+    [
+      "Sett",
+      "Varus",
+      "Nasus",
+      "Malzahar",
+      "Aurora"
+    ],
+    [
+      "Kennen",
+      "Zoe",
+      "Lux",
+      "Galio",
+      "Evelynn",
+      "Mundo"
+    ],
+    [
+      "Katarina",
+      "Lillia",
+      "Karthus",
+      "Syndra",
+      "Jinx",
+      "Nunu"
+    ],
+    [
+      "Kayn",
+      "Renekton",
+      "Renata",
+      "Braum",
+      "Evelynn",
+      "Mundo"
+    ],
+    [
+      "Zoe",
+      "Illaoi",
+      "Camille",
+      "Bard",
+      "Xayah"
+    ],
+    [
+      "Elise",
+      "Karthus",
+      "Qiyana",
+      "KSante",
+      "Ahri"
+    ]
+  ],
+  "snapshotSha256": "e66ad6af61d4424db62bd7c90f52115414e1840a034e28edf22f2b2014d71208"
+}
